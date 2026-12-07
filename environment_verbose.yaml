@@ -5,7 +5,6 @@ channels:
   - conda-forge
 
 dependencies:
-  - cucim=24.04.00=cuda12_py310_240410_ga24abfd_0
   - cupy=13.4.1=py310hab14140_1
   - cupy-core=13.4.1=py310h4564b94_1
   - numpy=1.23.5=py310h53a5b5f_0
